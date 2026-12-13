@@ -6,6 +6,7 @@ window.__ROST = {
  "Rätt! Ordet står på sin plats.": "008c022367",
  "Inte den. Vilket ord kommer först?": "d7336c5e65",
  "Titta på första bokstaven. Det här ordet kommer först nu.": "b68f0e63e9",
+ "Titta på andra bokstaven. Det här ordet kommer först nu.": "5f48614557",
  "Nivå ett är klar!": "cbd8e9dd28",
  "Nivå två är klar!": "6de19b3e30",
  "Nivå tre är klar!": "52bb4c849f",

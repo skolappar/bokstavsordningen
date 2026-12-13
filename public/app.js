@@ -156,8 +156,10 @@ function valj(ord, knapp) {
       tala(D.fraser.fel1);
       skicka('hint', 1);
     } else {
-      $('#svarstext').textContent = D.fraser.fel2;
-      tala(D.fraser.fel2);
+      /* level 2: every word starts with the same letter, so the hint points at the second one */
+      const fel2 = S.niva === 2 ? D.fraser.fel2andra : D.fraser.fel2;
+      $('#svarstext').textContent = fel2;
+      tala(fel2);
       skicka('hint', 2);
       const ratt = $('#lada').querySelector('button[data-ord="' + S.ratt + '"]');
       if (ratt) ratt.classList.add('puls');
@@ -247,7 +249,8 @@ function init() {
   $('#lasIgen').addEventListener('click', function () {
     const r = runda();
     if (!r) return;
-    if (S.kvar.length) tala(D.fraser.fel1);
+    /* replay the level's instruction – not "Inte den", which sounded like a mistake */
+    if (S.kvar.length) tala(D.fraser['n' + S.niva]);
     else tala(r.forklaring);
   });
   $('#nivaKnapp').addEventListener('click', function () {

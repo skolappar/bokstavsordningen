@@ -9,6 +9,7 @@ window.BO = {
     ratt: 'Rätt! Ordet står på sin plats.',
     fel1: 'Inte den. Vilket ord kommer först?',
     fel2: 'Titta på första bokstaven. Det här ordet kommer först nu.',
+    fel2andra: 'Titta på andra bokstaven. Det här ordet kommer först nu.',
     n1klar: 'Nivå ett är klar!',
     n2klar: 'Nivå två är klar!',
     n3klar: 'Nivå tre är klar!',
